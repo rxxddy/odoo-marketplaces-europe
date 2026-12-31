@@ -1,5 +1,7 @@
 # Where to sell and buy Odoo modules in Europe
 
+![Where to sell and buy Odoo modules in Europe](banner.png)
+
 A plain comparison of the places where Odoo modules are sold, for developers who want to sell paid modules and for companies that buy them. Facts are linked to their source. Corrections are welcome as pull requests.
 
 Last checked: December 2026.
@@ -30,6 +32,8 @@ Customers on Odoo Online (the SaaS) cannot install paid third-party modules, exc
 
 - **Odoo Apps**: biggest choice, quality varies a lot. Read the reviews, check the last update date and test on a copy of your database. Refunds follow [Odoo's refund policy](https://apps.odoo.com/apps/refund-policy).
 - **OCA**: free and peer-reviewed, but you need someone to install and maintain it. Check that the module exists for your version.
+![Live demo of a module on karakorum.dev](demo.jpg)
+
 - **Artificers' Guild of Karakorum**: fewer modules, each release reviewed by a person; some have a live demo you can use before paying. Purchases include future versions. Payment by card through Polar or by bank transfer.
 - **Directly from a partner**: fine when you know them. Ask for the source code, a licence in writing and who maintains it after go-live.
 
